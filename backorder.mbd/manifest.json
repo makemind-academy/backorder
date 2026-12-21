@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0.0",
+  "manifest": {
+    "id": "com.makemind.sample.backorder",
+    "name": "Backorder",
+    "version": "1.0.1",
+    "schemaVersion": "1.0.0",
+    "type": "application",
+    "entryPoint": "ui.app",
+    "description": "An order that ships in parts is charged only for what has shipped; lines on backorder are charged when they ship and can be cancelled free until then.",
+    "provider": "MakeMind",
+    "license": "MIT",
+    "category": "business",
+    "tags": [
+      "sample"
+    ],
+    "publisher": {
+      "name": "makemind.dev",
+      "email": "dev@makemind.dev"
+    }
+  },
+  "compatibility": { "minRuntimeVersion": "0.1.0" }
+}

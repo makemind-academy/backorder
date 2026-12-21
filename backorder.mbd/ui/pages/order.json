@@ -1,0 +1,36 @@
+{
+  "type": "page",
+  "title": "Order 7731",
+  "version": "1.0.0",
+  "state": { "initial": { "lines": [], "charged": "", "charges": [], "notice": "" } },
+  "onInit": { "type": "tool", "tool": "bo.state", "params": {} },
+  "content": {
+    "type": "center",
+    "child": {
+      "type": "linear", "direction": "vertical", "alignment": "center", "spacing": 12,
+      "children": [
+        { "type": "text", "text": "SPOKE & CHAIN · ORDER 7731 · TOMÁS",
+          "style": { "fontSize": 13, "color": "#64748b", "letterSpacing": 2.0 } },
+        { "type": "text", "text": "{{charged}}",
+          "style": { "fontSize": 22, "fontWeight": "bold", "color": "#0f172a" } },
+        { "type": "box", "width": 360,
+          "child": { "type": "list", "items": "{{lines}}", "shrinkWrap": true, "spacing": 4,
+            "itemTemplate": { "type": "text", "text": "{{item.line}}", "style": { "fontSize": 16, "color": "#334155" } } } },
+        { "type": "linear", "direction": "horizontal", "spacing": 10, "children": [
+          { "type": "button", "label": "Dispatch what is in stock",
+            "onTap": { "type": "tool", "tool": "bo.dispatch", "params": {} } },
+          { "type": "button", "label": "Cancel rear hub",
+            "onTap": { "type": "tool", "tool": "bo.cancel", "params": { "item": "rear hub" } } },
+          { "type": "button", "label": "Cancel chain",
+            "onTap": { "type": "tool", "tool": "bo.cancel", "params": { "item": "chain" } } }
+        ] },
+        { "type": "text", "text": "{{notice}}", "style": { "fontSize": 15, "color": "#b45309" } },
+        { "type": "box", "width": 420,
+          "child": { "type": "list", "items": "{{charges}}", "shrinkWrap": true, "spacing": 4,
+            "itemTemplate": { "type": "text", "text": "{{item.line}}", "style": { "fontSize": 14, "color": "#1d4ed8" } } } },
+        { "type": "text", "text": "Each line is charged when it ships · a backordered line can be cancelled free",
+          "style": { "fontSize": 13, "color": "#64748b" } }
+      ]
+    }
+  }
+}
